@@ -1,0 +1,12 @@
+Training Set Metrics
+MAE: 3.7342
+RMSE: 4.6836
+R2: 0.9849
+
+Test Set Metrics
+MAE: 4.2564
+RMSE: 5.2453
+R2: 0.9861
+
+Learned Weights (bias + features)
+[  3.0492834  -16.3422201  -28.01520619 -18.93011106]
