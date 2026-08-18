@@ -70,6 +70,10 @@ class LinearRegressionNumPy:
     def fit(self, X, y, verbose=False):
         """
         Train the model using batch Gradient Descent.
+        An iterative optimization algorithm used to find the minimum of a function.
+        In machine learning and neural networks, it works by taking repeated steps in the
+        opposite direction of the function's gradient (the slope) to adjust parameters
+        and reduce prediction error until it reaches the lowest possible loss.
 
         Parameters
         ----------
