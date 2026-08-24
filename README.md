@@ -10,7 +10,7 @@ My goal is to continuously build real-world projects and grow from a **Data Anal
 
 ## 👨‍💻 About Me
 
-I am an aspiring **Data Analyst and future Data Scientist** passionate about working with data, discovering patterns, generating insights, and building machine learning solutions.
+I am an **Data Analyst and future Data Scientist** passionate about working with data, discovering patterns, generating insights, and building machine learning solutions.
 
 I am developing my skills through practical projects, data analysis, experimentation, and continuous learning.
 
