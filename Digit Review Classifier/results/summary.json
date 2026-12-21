@@ -1,0 +1,13 @@
+{
+  "train": 1347,
+  "test": 450,
+  "errors": 10,
+  "accuracy": 0.97778,
+  "policy": {
+    "reviewed": 45,
+    "captured": 7,
+    "random_expected": 1.0,
+    "remaining_errors": 3,
+    "auto_accuracy": 0.99259
+  }
+}
