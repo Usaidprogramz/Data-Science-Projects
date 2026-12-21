@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="400" viewBox="0 0 840 400">
+<rect width="840" height="400" rx="22" fill="#091722"/>
+<g font-family="sans-serif" fill="#eaf6ff" font-size="17">
+<text x="38" y="48" font-weight="bold" font-size="26">Daily forecast error around a demand jump</text>
+<text x="38" y="80">Mean absolute error in simulated orders per day · Lower is better</text>
+<text x="38" y="137">All 84 days</text>
+<rect x="218" y="113" width="189.41" height="15" rx="4" fill="#a99aff"/>
+<text x="417.41" y="126">15.30</text>
+<rect x="218" y="135" width="197.54" height="15" rx="4" fill="#67efdb"/>
+<text x="425.54" y="148">15.96</text>
+<text x="38" y="199">Before jump</text>
+<rect x="218" y="175" width="155.36" height="15" rx="4" fill="#a99aff"/>
+<text x="383.36" y="188">12.55</text>
+<rect x="218" y="197" width="129.56" height="15" rx="4" fill="#67efdb"/>
+<text x="357.56" y="210">10.46</text>
+<text x="38" y="261">First 14 days</text>
+<rect x="218" y="237" width="428.04" height="15" rx="4" fill="#a99aff"/>
+<text x="656.04" y="250">34.57</text>
+<rect x="218" y="259" width="480.00" height="15" rx="4" fill="#67efdb"/>
+<text x="708.00" y="272">38.77</text>
+<text x="38" y="323">Next 28 days</text>
+<rect x="218" y="299" width="121.16" height="15" rx="4" fill="#a99aff"/>
+<text x="349.16" y="312">9.79</text>
+<rect x="218" y="321" width="158.31" height="15" rx="4" fill="#67efdb"/>
+<text x="386.31" y="334">12.79</text>
+<text x="218" y="379" fill="#a99aff">Last week</text><text x="430" y="379" fill="#67efdb">Four-week average</text></g></svg>
