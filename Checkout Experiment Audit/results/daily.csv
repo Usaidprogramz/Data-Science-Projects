@@ -1,0 +1,85 @@
+scenario,policy,day,first_wins,cumulative_wins,rate
+no_change,Final day,1,0,0,0.0
+no_change,Final day,2,0,0,0.0
+no_change,Final day,3,0,0,0.0
+no_change,Final day,4,0,0,0.0
+no_change,Final day,5,0,0,0.0
+no_change,Final day,6,0,0,0.0
+no_change,Final day,7,0,0,0.0
+no_change,Final day,8,0,0,0.0
+no_change,Final day,9,0,0,0.0
+no_change,Final day,10,0,0,0.0
+no_change,Final day,11,0,0,0.0
+no_change,Final day,12,0,0,0.0
+no_change,Final day,13,0,0,0.0
+no_change,Final day,14,5054,5054,0.05054
+no_change,Daily,1,4876,4876,0.04876
+no_change,Daily,2,2943,7819,0.07819
+no_change,Daily,3,2003,9822,0.09822
+no_change,Daily,4,1661,11483,0.11483
+no_change,Daily,5,1297,12780,0.1278
+no_change,Daily,6,1031,13811,0.13811
+no_change,Daily,7,982,14793,0.14793
+no_change,Daily,8,773,15566,0.15566
+no_change,Daily,9,689,16255,0.16255
+no_change,Daily,10,672,16927,0.16927
+no_change,Daily,11,572,17499,0.17499
+no_change,Daily,12,512,18011,0.18011
+no_change,Daily,13,553,18564,0.18564
+no_change,Daily,14,496,19060,0.1906
+no_change,Adjusted daily,1,343,343,0.00343
+no_change,Adjusted daily,2,235,578,0.00578
+no_change,Adjusted daily,3,204,782,0.00782
+no_change,Adjusted daily,4,200,982,0.00982
+no_change,Adjusted daily,5,166,1148,0.01148
+no_change,Adjusted daily,6,149,1297,0.01297
+no_change,Adjusted daily,7,104,1401,0.01401
+no_change,Adjusted daily,8,98,1499,0.01499
+no_change,Adjusted daily,9,112,1611,0.01611
+no_change,Adjusted daily,10,76,1687,0.01687
+no_change,Adjusted daily,11,86,1773,0.01773
+no_change,Adjusted daily,12,77,1850,0.0185
+no_change,Adjusted daily,13,71,1921,0.01921
+no_change,Adjusted daily,14,55,1976,0.01976
+one_point_gain,Final day,1,0,0,0.0
+one_point_gain,Final day,2,0,0,0.0
+one_point_gain,Final day,3,0,0,0.0
+one_point_gain,Final day,4,0,0,0.0
+one_point_gain,Final day,5,0,0,0.0
+one_point_gain,Final day,6,0,0,0.0
+one_point_gain,Final day,7,0,0,0.0
+one_point_gain,Final day,8,0,0,0.0
+one_point_gain,Final day,9,0,0,0.0
+one_point_gain,Final day,10,0,0,0.0
+one_point_gain,Final day,11,0,0,0.0
+one_point_gain,Final day,12,0,0,0.0
+one_point_gain,Final day,13,0,0,0.0
+one_point_gain,Final day,14,82945,82945,0.82945
+one_point_gain,Daily,1,17295,17295,0.17295
+one_point_gain,Daily,2,13573,30868,0.30868
+one_point_gain,Daily,3,10871,41739,0.41739
+one_point_gain,Daily,4,8964,50703,0.50703
+one_point_gain,Daily,5,7459,58162,0.58162
+one_point_gain,Daily,6,6232,64394,0.64394
+one_point_gain,Daily,7,5314,69708,0.69708
+one_point_gain,Daily,8,4496,74204,0.74204
+one_point_gain,Daily,9,3898,78102,0.78102
+one_point_gain,Daily,10,3194,81296,0.81296
+one_point_gain,Daily,11,2794,84090,0.8409
+one_point_gain,Daily,12,2311,86401,0.86401
+one_point_gain,Daily,13,2042,88443,0.88443
+one_point_gain,Daily,14,1816,90259,0.90259
+one_point_gain,Adjusted daily,1,2104,2104,0.02104
+one_point_gain,Adjusted daily,2,3281,5385,0.05385
+one_point_gain,Adjusted daily,3,3789,9174,0.09174
+one_point_gain,Adjusted daily,4,4060,13234,0.13234
+one_point_gain,Adjusted daily,5,4418,17652,0.17652
+one_point_gain,Adjusted daily,6,4578,22230,0.2223
+one_point_gain,Adjusted daily,7,4529,26759,0.26759
+one_point_gain,Adjusted daily,8,4498,31257,0.31257
+one_point_gain,Adjusted daily,9,4452,35709,0.35709
+one_point_gain,Adjusted daily,10,4458,40167,0.40167
+one_point_gain,Adjusted daily,11,4325,44492,0.44492
+one_point_gain,Adjusted daily,12,4093,48585,0.48585
+one_point_gain,Adjusted daily,13,3967,52552,0.52552
+one_point_gain,Adjusted daily,14,3761,56313,0.56313

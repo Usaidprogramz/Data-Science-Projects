@@ -1,0 +1,5 @@
+{
+  "body": "If two checkouts convert at exactly the same rate, how often will an A/B test still pick a winner?\n\nFor Checkout Experiment Audit, I compared three stopping rules on the same synthetic visitor data so that only the decision rule changed. Across 100,000 experiments with identical conversion probabilities, testing daily and stopping at the first significant lift produced 19,060 false wins. Waiting until day 14 produced 5,054.\n\nA stricter daily threshold reduced false wins, but it also missed more genuine improvements in a second simulation. These results assume steady traffic and independent visitors.\n\nI used AI assistance for the analysis code, writing and cover art.\n\nHow does your team decide when an experiment has enough evidence to stop?",
+  "alt": "Checkout Experiment Audit by Muhammad Usaid. Two miniature carts carrying mint and white boxes sit beside a stopwatch, illustrating the timing of an A/B test.",
+  "hashtags": ["#ABTesting", "#DataScience", "#ProductAnalytics"]
+}
