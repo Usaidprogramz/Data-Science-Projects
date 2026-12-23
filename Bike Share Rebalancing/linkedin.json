@@ -1,0 +1,5 @@
+{
+  "body": "A van has 16 bikes and eight stations to supply before the morning rush. Where should the driver leave them?\n\nIn Bike Share Rebalancing, I used 180 synthetic mornings to build two delivery plans. One focused on average demand gaps. The other counted how often each station would have needed another bike. I tested both against an even split on the same 90 unseen mornings.\n\nThe first panel of my GitHub chart shows that average demand gaps won, serving 267 extra requests over the even split. The station breakdown shows why totals alone can mislead. The risk plan gained 234 rides overall, yet four stations lost rides.\n\nI left out returns and driving time. I used AI assistance for code, writing and artwork.\n\nWhat minimum service would you protect at each station?",
+  "alt": "Bike Share Rebalancing by Muhammad Usaid. Three teal city bikes stand beside empty docking slots on dark pavement under the question Where should the next bike go?",
+  "hashtags": ["#DataAnalytics", "#Optimization", "#BikeShare"]
+}

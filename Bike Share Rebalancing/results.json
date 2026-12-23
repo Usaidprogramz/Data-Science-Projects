@@ -1,0 +1,136 @@
+{
+  "seed": 231226,
+  "train_days": 180,
+  "test_days": 90,
+  "budget": 16,
+  "stations": [
+    "Campus",
+    "Market",
+    "Museum",
+    "Harbor",
+    "Park",
+    "Hill",
+    "Library",
+    "West"
+  ],
+  "opening": [
+    5,
+    7,
+    6,
+    4,
+    6,
+    3,
+    4,
+    5
+  ],
+  "docks": [
+    16,
+    14,
+    12,
+    12,
+    12,
+    10,
+    10,
+    12
+  ],
+  "test_requests": 5297,
+  "policies": {
+    "Even split": {
+      "deliveries": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "missed_by_station": [
+        514,
+        250,
+        9,
+        397,
+        135,
+        171,
+        62,
+        72
+      ],
+      "missed": 1610,
+      "missed_per_day": 17.889,
+      "served_pct": 69.61
+    },
+    "Mean gap": {
+      "deliveries": [
+        7,
+        2,
+        0,
+        4,
+        0,
+        3,
+        0,
+        0
+      ],
+      "missed_by_station": [
+        197,
+        250,
+        26,
+        281,
+        193,
+        122,
+        136,
+        138
+      ],
+      "missed": 1343,
+      "missed_per_day": 14.922,
+      "served_pct": 74.65
+    },
+    "Stockout risk": {
+      "deliveries": [
+        7,
+        2,
+        0,
+        2,
+        0,
+        4,
+        1,
+        0
+      ],
+      "missed_by_station": [
+        197,
+        250,
+        26,
+        397,
+        193,
+        83,
+        92,
+        138
+      ],
+      "missed": 1376,
+      "missed_per_day": 15.289,
+      "served_pct": 74.02
+    }
+  },
+  "stockout_risk_vs": {
+    "Even split": {
+      "fewer_missed": 234,
+      "reduction_pct": 14.53,
+      "days_better": 69,
+      "days_tied": 11,
+      "saved_per_day_ci95": [
+        2.078,
+        3.122
+      ]
+    },
+    "Mean gap": {
+      "fewer_missed": -33,
+      "reduction_pct": -2.46,
+      "days_better": 22,
+      "days_tied": 24,
+      "saved_per_day_ci95": [
+        -0.611,
+        -0.133
+      ]
+    }
+  }
+}
