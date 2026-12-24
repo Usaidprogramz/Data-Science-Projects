@@ -1,0 +1,5 @@
+{
+  "body": "A repair shop promises a one-week turnaround. Should a phone that arrived yesterday and is still on the bench count in today’s report?\n\nIn Phone Repair Wait Times, I used AI assistance to simulate repair tickets and compare three ways to answer that question. I chose Kaplan-Meier because it uses the time each open ticket has already spent in the shop.\n\nAcross 1,000 simulated shops with a stable mix of repairs, counting only closed tickets overstated the seven-day completion rate by 9.7 percentage points on average. When more phones needed parts in the final week, even Kaplan-Meier was 5.4 points too optimistic.\n\nWhat would you check before quoting a wait time to the next customer?",
+  "alt": "Phone Repair Wait Times by Muhammad Usaid. A mint hourglass stands beside an open smartphone and a precision screwdriver on a dark workbench.",
+  "hashtags": ["#DataAnalytics", "#SurvivalAnalysis", "#Python"]
+}

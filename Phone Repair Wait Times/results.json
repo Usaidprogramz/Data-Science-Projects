@@ -1,0 +1,63 @@
+{
+  "seed": 24122026,
+  "days": 21,
+  "tickets_per_day": 40,
+  "horizon_days": 7,
+  "replications_per_case": 1000,
+  "scenarios": {
+    "Stable parts mix": {
+      "mean_actual_pct": 68.755,
+      "mean_closed": 677.06,
+      "methods": {
+        "Closed only": {
+          "mean_estimate_pct": 78.411,
+          "bias_pp": 9.655,
+          "mae_pp": 9.655,
+          "error_p05_pp": 8.145,
+          "error_p95_pp": 11.251
+        },
+        "Mature cohort": {
+          "mean_estimate_pct": 68.752,
+          "bias_pp": -0.003,
+          "mae_pp": 0.845,
+          "error_p05_pp": -1.643,
+          "error_p95_pp": 1.786
+        },
+        "Kaplan-Meier": {
+          "mean_estimate_pct": 68.768,
+          "bias_pp": 0.013,
+          "mae_pp": 0.525,
+          "error_p05_pp": -1.104,
+          "error_p95_pp": 1.098
+        }
+      }
+    },
+    "More parts delays in the final week": {
+      "mean_actual_pct": 52.003,
+      "mean_closed": 570.46,
+      "methods": {
+        "Closed only": {
+          "mean_estimate_pct": 74.377,
+          "bias_pp": 22.374,
+          "mae_pp": 22.374,
+          "error_p05_pp": 20.921,
+          "error_p95_pp": 23.858
+        },
+        "Mature cohort": {
+          "mean_estimate_pct": 65.42,
+          "bias_pp": 13.417,
+          "mae_pp": 13.417,
+          "error_p05_pp": 11.975,
+          "error_p95_pp": 14.977
+        },
+        "Kaplan-Meier": {
+          "mean_estimate_pct": 57.365,
+          "bias_pp": 5.362,
+          "mae_pp": 5.362,
+          "error_p05_pp": 4.363,
+          "error_p95_pp": 6.36
+        }
+      }
+    }
+  }
+}
