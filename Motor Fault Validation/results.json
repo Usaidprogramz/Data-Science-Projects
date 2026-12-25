@@ -1,0 +1,53 @@
+{
+  "first_seed": 20261225,
+  "fleets": 50,
+  "train_motors": 120,
+  "test_motors": 60,
+  "always_healthy_pct": 50,
+  "results": {
+    "signal": {
+      "knn": {
+        "shared_pct": 98.667,
+        "unseen_pct": 66.333,
+        "paired_gap_pp": 32.333,
+        "gap_p10_p90_pp": [
+          23.333,
+          41.667
+        ],
+        "shared_wins": 50
+      },
+      "linear": {
+        "shared_pct": 77.5,
+        "unseen_pct": 74.133,
+        "paired_gap_pp": 3.367,
+        "gap_p10_p90_pp": [
+          -1.667,
+          8.5
+        ],
+        "shared_wins": 36
+      }
+    },
+    "control": {
+      "knn": {
+        "shared_pct": 97.833,
+        "unseen_pct": 50.933,
+        "paired_gap_pp": 46.9,
+        "gap_p10_p90_pp": [
+          40.0,
+          55.0
+        ],
+        "shared_wins": 50
+      },
+      "linear": {
+        "shared_pct": 60.767,
+        "unseen_pct": 51.3,
+        "paired_gap_pp": 9.467,
+        "gap_p10_p90_pp": [
+          0.0,
+          20.333
+        ],
+        "shared_wins": 41
+      }
+    }
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "body": "How could a model score 97.8% balanced accuracy after I removed the fault signal?\n\nIn Motor Fault Validation, I used AI assistance to build and test 50 synthetic motor fleets. Each motor had its own vibration pattern. I kept the test readings fixed and changed which motors appeared in training.\n\nEven with the fault signal removed, nearest neighbors could recognize familiar motors and recover their labels. On unseen motors, the score fell to 50.9%.\n\nThe simulation assumes each motor keeps the same fault status. For a new installation, I would hold out whole motors before comparing models.\n\nWhich repeated observations could make your own test score misleading?",
+  "alt": "Motor Fault Validation cover showing a cutaway electric motor with copper coils and a steel bearing, a second motor behind it and the subtitle Test on unseen motors.",
+  "hashtags": ["#MachineLearning", "#DataLeakage", "#PredictiveMaintenance"]
+}
