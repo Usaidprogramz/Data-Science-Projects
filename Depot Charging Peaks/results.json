@@ -1,0 +1,50 @@
+{
+  "seed": 20261227,
+  "calibration_days": 120,
+  "test_days": 245,
+  "reference_days_at_or_above_limit": 67,
+  "limit_kw": 450,
+  "intervals": {
+    "30": {
+      "mean_peak_loss_kw": 21.83,
+      "p90_peak_loss_kw": 44.17,
+      "direct": {
+        "cutoff_kw": 450,
+        "hits": 38,
+        "missed": 29,
+        "false_alarms": 0,
+        "correct_negatives": 178
+      },
+      "calibrated": {
+        "cutoff_kw": 407.5,
+        "hits": 64,
+        "missed": 3,
+        "false_alarms": 10,
+        "correct_negatives": 168
+      }
+    },
+    "60": {
+      "mean_peak_loss_kw": 69.18,
+      "p90_peak_loss_kw": 125.08,
+      "direct": {
+        "cutoff_kw": 450,
+        "hits": 3,
+        "missed": 64,
+        "false_alarms": 0,
+        "correct_negatives": 178
+      },
+      "calibrated": {
+        "cutoff_kw": 289.1666666666667,
+        "hits": 67,
+        "missed": 0,
+        "false_alarms": 83,
+        "correct_negatives": 95
+      }
+    }
+  },
+  "example": {
+    "day": 140,
+    "quarter_hour_kw": 450.0,
+    "hourly_kw": 416.25
+  }
+}

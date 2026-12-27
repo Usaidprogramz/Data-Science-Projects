@@ -1,0 +1,5 @@
+{
+  "body": "The energy totals agree. So why did one meter report flag a busy charging day while another missed it?\n\nFor Depot Charging Peaks, I used AI assistance to simulate 24 electric vans and compare three reporting intervals. I kept the charging sessions identical so I could isolate what averaging does to a peak.\n\nAcross 245 test days, 67 reached 450 kW over a quarter hour. The same threshold on hourly averages caught just three. Lowering the hourly cutoff using earlier days caught all 67, but added 83 false alarms.\n\nThe simulation assumes constant charging power. Real vans can slow down as their batteries fill.\n\nHow many extra reviews would your team accept to avoid missing a peak?",
+  "alt": "Depot Charging Peaks by Muhammad Usaid. Four white delivery vans plug into glowing teal chargers outside a dark depot at dusk.",
+  "hashtags": ["#DataAnalytics", "#EVCharging", "#Python"]
+}
