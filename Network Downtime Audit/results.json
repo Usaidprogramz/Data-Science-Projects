@@ -1,0 +1,120 @@
+{
+  "seed": 281226,
+  "sites": 120,
+  "horizon_minutes": 43200,
+  "target_percent": 99.9,
+  "runs": [
+    {
+      "extra": 0,
+      "alerts": 364,
+      "raw": {
+        "site_minutes": 5112,
+        "sites_over_budget": 53,
+        "false_flags": 0,
+        "sites_with_wrong_minutes": 1
+      },
+      "lag": {
+        "site_minutes": 5105,
+        "sites_over_budget": 53,
+        "false_flags": 0,
+        "sites_with_wrong_minutes": 0
+      },
+      "merged": {
+        "site_minutes": 5105,
+        "sites_over_budget": 53,
+        "false_flags": 0,
+        "sites_with_wrong_minutes": 0
+      },
+      "reference": {
+        "site_minutes": 5105,
+        "sites_over_budget": 53,
+        "false_flags": 0,
+        "sites_with_wrong_minutes": 0
+      }
+    },
+    {
+      "extra": 1,
+      "alerts": 728,
+      "raw": {
+        "site_minutes": 6607,
+        "sites_over_budget": 71,
+        "false_flags": 18,
+        "sites_with_wrong_minutes": 107
+      },
+      "lag": {
+        "site_minutes": 5105,
+        "sites_over_budget": 53,
+        "false_flags": 0,
+        "sites_with_wrong_minutes": 0
+      },
+      "merged": {
+        "site_minutes": 5105,
+        "sites_over_budget": 53,
+        "false_flags": 0,
+        "sites_with_wrong_minutes": 0
+      },
+      "reference": {
+        "site_minutes": 5105,
+        "sites_over_budget": 53,
+        "false_flags": 0,
+        "sites_with_wrong_minutes": 0
+      }
+    },
+    {
+      "extra": 2,
+      "alerts": 1092,
+      "raw": {
+        "site_minutes": 8094,
+        "sites_over_budget": 86,
+        "false_flags": 33,
+        "sites_with_wrong_minutes": 107
+      },
+      "lag": {
+        "site_minutes": 5375,
+        "sites_over_budget": 57,
+        "false_flags": 4,
+        "sites_with_wrong_minutes": 70
+      },
+      "merged": {
+        "site_minutes": 5105,
+        "sites_over_budget": 53,
+        "false_flags": 0,
+        "sites_with_wrong_minutes": 0
+      },
+      "reference": {
+        "site_minutes": 5105,
+        "sites_over_budget": 53,
+        "false_flags": 0,
+        "sites_with_wrong_minutes": 0
+      }
+    },
+    {
+      "extra": 3,
+      "alerts": 1456,
+      "raw": {
+        "site_minutes": 9668,
+        "sites_over_budget": 90,
+        "false_flags": 37,
+        "sites_with_wrong_minutes": 107
+      },
+      "lag": {
+        "site_minutes": 5641,
+        "sites_over_budget": 60,
+        "false_flags": 7,
+        "sites_with_wrong_minutes": 87
+      },
+      "merged": {
+        "site_minutes": 5105,
+        "sites_over_budget": 53,
+        "false_flags": 0,
+        "sites_with_wrong_minutes": 0
+      },
+      "reference": {
+        "site_minutes": 5105,
+        "sites_over_budget": 53,
+        "false_flags": 0,
+        "sites_with_wrong_minutes": 0
+      }
+    }
+  ]
+}

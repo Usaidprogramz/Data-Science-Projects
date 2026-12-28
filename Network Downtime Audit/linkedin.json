@@ -1,0 +1,5 @@
+{
+  "body": "Three monitors report the same network outage. How many minutes should go into the monthly uptime report?\n\nIn Network Downtime Audit, I used SQL to merge alerts at each site. My tip is to compare each start time with the latest end time across all earlier rows. Looking back just one row can miss a long outage that contains several shorter alerts.\n\nWith three extra alerts per base alert, adding durations falsely put 37 of 120 simulated sites below 99.9% uptime. The running maximum matched a minute-by-minute check for every site.\n\nI used AI assistance for the code, writing and cover. The synthetic data assumes complete monitoring, so missed outages remain an open problem.\n\nHow does your team handle gaps in monitoring?",
+  "alt": "Network Downtime Audit by Muhammad Usaid. A teal Ethernet plug faces a network switch beneath the subtitle Merge overlapping alerts with SQL.",
+  "hashtags": ["#SQL", "#DataAnalytics", "#NetworkMonitoring"]
+}
