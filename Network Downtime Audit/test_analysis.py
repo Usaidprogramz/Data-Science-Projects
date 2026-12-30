@@ -1,7 +1,46 @@
 import random
 import unittest
 
+from analysis import monitoring_report, monitoring_summary
 from analysis import HORIZON, audit, breaches, episodes, simulate, summarize
+
+
+class TestMonitoring(unittest.TestCase):
+    def test_gaps_duplicates_and_unobserved_site(self):
+        windows = [(1, -1, 4), (1, 2, 4), (1, 7, 12)]
+        alerts = [(1, 1, 2), (1, 3, 9), (1, 4, 6), (2, 0, 10)]
+        a, b = monitoring_report(alerts, windows, 10, 2)
+        self.assertEqual(a, dict(site=1, observed_minutes=7, up_minutes=3,
+                                 down_minutes=4, unknown_minutes=3,
+                                 monitoring_coverage_pct=70, observed_availability_pct=42.857143))
+        self.assertEqual(b["unknown_minutes"], 10)
+        self.assertEqual(b["up_minutes"] + b["down_minutes"], 0)
+        self.assertIsNone(b["observed_availability_pct"])
+        self.assertIsNone(monitoring_summary([b])["observed_availability_pct"])
+        self.assertEqual(monitoring_summary([a, b])["monitoring_coverage_pct"], 35)
+
+    def test_random_windows_against_minute_scan(self):
+        rng = random.Random(77)
+        def intervals():
+            for _ in range(rng.randrange(15)):
+                lo = rng.randrange(-10, 70)
+                yield rng.randint(1, 3), lo, lo + rng.randint(1, 25)
+        for _ in range(50):
+            alerts, windows = list(intervals()), list(intervals())
+            for r in monitoring_report(alerts, windows, 60, 3):
+                def minutes(data):
+                    return {m for s, a, b in data if s == r["site"]
+                            for m in range(max(0, a), min(60, b))}
+                down, seen = minutes(alerts), minutes(windows)
+                self.assertEqual(r["up_minutes"], len(seen - down))
+                self.assertEqual(r["down_minutes"], len(seen & down))
+                self.assertEqual(r["unknown_minutes"], 60 - len(seen))
+
+    def test_complete_coverage_matches_original(self):
+        rows = sum(simulate(), [])
+        report = monitoring_report(rows, [(i, 0, HORIZON) for i in range(1, 121)])
+        self.assertEqual([r["down_minutes"] for r in report], [r["merged"] for r in audit(rows)])
+        self.assertEqual(monitoring_summary(report)["monitoring_coverage_pct"], 100)
 
 
 class TestCoverage(unittest.TestCase):

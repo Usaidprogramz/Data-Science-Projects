@@ -71,6 +71,52 @@ def audit(rows, horizon=HORIZON, sites=SITES):
     return result
 
 
+def monitoring_windows():
+    """Simulated collector logs, independent of the outage generator."""
+    for site in range(1, SITES + 1):
+        if site == SITES:
+            continue  # No telemetry at this site.
+        if site % 3 == 0:
+            yield site, 0, HORIZON
+        else:
+            gap_start = (site * 347) % (HORIZON - 1440) + 1
+            yield site, 0, gap_start
+            yield site, gap_start + (60 if site % 3 == 1 else 1440), HORIZON
+
+
+def monitoring_report(alerts, windows, horizon=HORIZON, sites=SITES):
+    """Measure service only within the union of valid observation windows."""
+    if horizon <= 0 or sites <= 0:
+        raise ValueError("Expected a positive horizon and site count")
+    query = Path(__file__).with_name("coverage.sql").read_text(encoding="utf-8")
+    db = sqlite3.connect(":memory:")
+    try:
+        db.row_factory = sqlite3.Row
+        db.execute("CREATE TABLE sites(site INTEGER PRIMARY KEY)")
+        db.executemany("INSERT INTO sites VALUES (?)", ((i,) for i in range(1, sites + 1)))
+        for table, data in (("outages", alerts), ("windows", windows)):
+            rows = list(data)
+            if any(not 1 <= s <= sites or lo >= hi for s, lo, hi in rows):
+                raise ValueError("Invalid site or interval")
+            db.execute(f"CREATE TABLE {table}(site INT, lo INT, hi INT)")
+            db.executemany(f"INSERT INTO {table} VALUES (?,?,?)",
+                           ((s, lo, hi) for s, _, lo, hi, _ in episodes(rows, horizon)))
+        return [dict(row) for row in db.execute(query, {"horizon": horizon})]
+    finally:
+        db.close()
+
+
+def monitoring_summary(records):
+    totals = {key: sum(r[key] for r in records)
+              for key in ("observed_minutes", "up_minutes", "down_minutes", "unknown_minutes")}
+    observed = totals["observed_minutes"]
+    total = observed + totals["unknown_minutes"]
+    return dict(**totals,
+                monitoring_coverage_pct=round(100 * observed / total, 6),
+                observed_availability_pct=round(100 * totals["up_minutes"] / observed, 6)
+                if observed else None)
+
+
 def breaches(minutes, horizon=HORIZON):
     # Exactly 99.9% availability meets the target.
     return minutes * 1000 > horizon
@@ -125,6 +171,12 @@ def main():
             writer.writerows(dict(extra=extra, **record) for record in records)
             runs.append(dict(extra=extra, alerts=len(rows), **summarize(records)))
     output = dict(seed=SEED, sites=SITES, horizon_minutes=HORIZON, target_percent=99.9, runs=runs)
+    records = monitoring_report(rows, monitoring_windows())
+    with open("monitoring.csv", "w", newline="", encoding="utf-8") as file:
+        writer = csv.DictWriter(file, fieldnames=list(records[0]), lineterminator="\n")
+        writer.writeheader()
+        writer.writerows(records)
+    output["monitoring"] = monitoring_summary(records)
     Path("results.json").write_text(json.dumps(output, indent=2) + "\n", encoding="utf-8")
     chart(runs)
 

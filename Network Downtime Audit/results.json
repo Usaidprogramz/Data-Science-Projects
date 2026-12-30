@@ -116,5 +116,13 @@
         "sites_with_wrong_minutes": 0
       }
     }
-  ]
+  ],
+  "monitoring": {
+    "observed_minutes": 5080800,
+    "up_minutes": 5075813,
+    "down_minutes": 4987,
+    "unknown_minutes": 103200,
+    "monitoring_coverage_pct": 98.009259,
+    "observed_availability_pct": 99.901846
+  }
 }
