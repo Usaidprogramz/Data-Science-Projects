@@ -1,0 +1,28 @@
+{
+  "seed": 301226,
+  "days_per_group": 2000,
+  "minutes_per_reading": 5,
+  "first_biased_index": 144,
+  "drift_per_reading_c": 0.01,
+  "allowance_c": 0.1,
+  "metrics": {
+    "Single reading": {
+      "limit": 0.7723618038135376,
+      "false_alarms": 29,
+      "early": 9,
+      "detected": 1991,
+      "missed": 0,
+      "median_minutes": 240.0,
+      "p90_minutes": 295.0
+    },
+    "CUSUM": {
+      "limit": 1.638889613340023,
+      "false_alarms": 18,
+      "early": 11,
+      "detected": 1989,
+      "missed": 0,
+      "median_minutes": 125.0,
+      "p90_minutes": 150.0
+    }
+  }
+}
