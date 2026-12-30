@@ -1,0 +1,5 @@
+{
+  "body": "Can a model get better overall while getting worse for two of three penguin species?\n\nIn Penguin Mass Estimates, I compared two ways to predict body mass from flipper length. One fitted a single line. The other let each species shift the line up or down. I kept 2009 separate to see how both models handled a later season.\n\nStart with the top row of the chart. Mean absolute error fell from 326 to 297 grams across 119 birds. Now look at the Chinstrap row. Error fell by 175 grams there, outweighing small increases for the other two species.\n\nI used AI assistance for the analysis, code, writing and cover. One season leaves the result sensitive to the mix of birds.\n\nWhich group would you check first before trusting an overall score?",
+  "alt": "Penguin Mass Estimates by Muhammad Usaid. An illustrated Gentoo penguin stands on ice with a mint measurement guide along its extended flipper.",
+  "hashtags": ["#DataScience", "#Regression", "#DataVisualization"]
+}

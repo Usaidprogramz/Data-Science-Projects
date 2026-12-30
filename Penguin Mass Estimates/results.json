@@ -1,0 +1,110 @@
+{
+  "source": "https://raw.githubusercontent.com/allisonhorst/palmerpenguins/8957207b78d6ccd1b4654a9dd9c9041b657478ab/inst/extdata/penguins.csv",
+  "sha256": "f204db2c753b0937caac3cb35258562c14f073e4bbc76be24b4c51ce22767a93",
+  "excluded": 2,
+  "train_n": 223,
+  "train_years": [
+    2007,
+    2008
+  ],
+  "test_year": 2009,
+  "training_medians_g": {
+    "Adelie": 3700.0,
+    "Chinstrap": 3700.0,
+    "Gentoo": 5025.0
+  },
+  "fits": {
+    "length": {
+      "slope_g_per_mm": 48.394596264281645,
+      "mass_at_200_mm_g": {
+        "Adelie": 4201.7546480787005,
+        "Chinstrap": 4201.7546480787005,
+        "Gentoo": 4201.7546480787005
+      }
+    },
+    "length + species": {
+      "slope_g_per_mm": 44.40422229637587,
+      "mass_at_200_mm_g": {
+        "Adelie": 4215.06732967167,
+        "Chinstrap": 3977.6864751485778,
+        "Gentoo": 4307.470226552385
+      }
+    }
+  },
+  "seed": 3030,
+  "bootstrap_draws": 10000,
+  "evaluation": {
+    "Adelie": {
+      "n": 52,
+      "mae_g": {
+        "species median": 391.8269230769231,
+        "length": 373.2448562909741,
+        "length + species": 384.9558703562494
+      },
+      "bias_g": {
+        "species median": 35.09615384615385,
+        "length": 153.4166930616997,
+        "length + species": 198.34541455423084
+      },
+      "mae_reduction_g": -11.711014065275226,
+      "paired_interval_g": [
+        -24.67811955016901,
+        1.4922841635905033
+      ]
+    },
+    "Chinstrap": {
+      "n": 24,
+      "mae_g": {
+        "species median": 266.6666666666667,
+        "length": 400.6525682102454,
+        "length + species": 225.6460785465787
+      },
+      "bias_g": {
+        "species median": -25.0,
+        "length": 383.99833857216066,
+        "length + species": 167.57838241385733
+      },
+      "mae_reduction_g": 175.0064896636667,
+      "paired_interval_g": [
+        120.72565741942083,
+        217.58381523227578
+      ]
+    },
+    "Gentoo": {
+      "n": 43,
+      "mae_g": {
+        "species median": 371.51162790697674,
+        "length": 226.50406686661353,
+        "length + species": 230.62032158187432
+      },
+      "bias_g": {
+        "species median": -115.69767441860465,
+        "length": -47.58209049546076,
+        "length + species": -15.363632546925167
+      },
+      "mae_reduction_g": -4.116254715260787,
+      "paired_interval_g": [
+        -16.086586961579684,
+        8.042116209017685
+      ]
+    },
+    "All": {
+      "n": 119,
+      "mae_g": {
+        "species median": 359.2436974789916,
+        "length": 325.748479323033,
+        "length + species": 297.0578569047349
+      },
+      "bias_g": {
+        "species median": -31.51260504201681,
+        "length": 127.29074179525568,
+        "length + species": 114.91770197676301
+      },
+      "mae_reduction_g": 28.690622418298116,
+      "paired_interval_g": [
+        16.01794766236265,
+        40.008946253719834
+      ]
+    }
+  }
+}
