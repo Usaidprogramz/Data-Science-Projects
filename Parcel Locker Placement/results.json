@@ -1,0 +1,174 @@
+{
+  "seed": 73109,
+  "train_days": 56,
+  "test_days": 28,
+  "train_orders": 14000,
+  "test_orders": 7000,
+  "walk_limit_m": 500,
+  "budget": 4,
+  "candidates": 18,
+  "plans": {
+    "Individual rank": {
+      "sites_xy": [
+        [
+          6,
+          7
+        ],
+        [
+          9,
+          7
+        ],
+        [
+          6,
+          12
+        ],
+        [
+          2,
+          7
+        ]
+      ],
+      "train_covered": 8706,
+      "test_covered": 4362,
+      "daily_coverage_pct_p10_p90": [
+        56.0,
+        68.88
+      ],
+      "test_coverage_pct_by_metres": {
+        "400": 55.39,
+        "500": 62.31,
+        "600": 67.93
+      }
+    },
+    "Straight line": {
+      "sites_xy": [
+        [
+          2,
+          7
+        ],
+        [
+          9,
+          2
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          17,
+          2
+        ]
+      ],
+      "train_covered": 9115,
+      "test_covered": 4502,
+      "daily_coverage_pct_p10_p90": [
+        59.88,
+        68.52
+      ],
+      "test_coverage_pct_by_metres": {
+        "400": 51.3,
+        "500": 64.31,
+        "600": 73.24
+      }
+    },
+    "Grid without river": {
+      "sites_xy": [
+        [
+          2,
+          7
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          17,
+          2
+        ]
+      ],
+      "train_covered": 10458,
+      "test_covered": 5167,
+      "daily_coverage_pct_p10_p90": [
+        69.84,
+        76.88
+      ],
+      "test_coverage_pct_by_metres": {
+        "400": 61.69,
+        "500": 73.81,
+        "600": 84.03
+      }
+    },
+    "Greedy walks": {
+      "sites_xy": [
+        [
+          6,
+          7
+        ],
+        [
+          13,
+          12
+        ],
+        [
+          17,
+          2
+        ],
+        [
+          6,
+          12
+        ]
+      ],
+      "train_covered": 11819,
+      "test_covered": 5910,
+      "daily_coverage_pct_p10_p90": [
+        82.0,
+        86.64
+      ],
+      "test_coverage_pct_by_metres": {
+        "400": 69.3,
+        "500": 84.43,
+        "600": 92.24
+      }
+    },
+    "Optimal walks": {
+      "sites_xy": [
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          12
+        ],
+        [
+          13,
+          12
+        ],
+        [
+          17,
+          2
+        ]
+      ],
+      "train_covered": 11819,
+      "test_covered": 5910,
+      "daily_coverage_pct_p10_p90": [
+        82.0,
+        86.64
+      ],
+      "test_coverage_pct_by_metres": {
+        "400": 69.3,
+        "500": 84.43,
+        "600": 92.24
+      }
+    }
+  },
+  "additional_test_orders_with_walk_optimization": {
+    "Individual rank": 1548,
+    "Straight line": 1408,
+    "Grid without river": 743,
+    "Greedy walks": 0,
+    "Optimal walks": 0
+  }
+}

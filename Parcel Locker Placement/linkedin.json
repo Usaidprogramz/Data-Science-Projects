@@ -1,0 +1,5 @@
+{
+  "body": "Would you walk 1,100 metres to collect a parcel you can see just 100 metres across a river?\n\nFor Parcel Locker Placement, I built a synthetic town with one footbridge. I compared all 3,060 ways to choose four sites from 18 candidates. I counted each order once, even when several lockers were close enough.\n\nOn 7,000 held-out orders, planning around walking routes put 5,910 within a 500 metre walk. Planning with straight lines reached 4,502 under the same walking test.\n\nI used AI to help write and test the code and create the artwork. The model assumes every locker has space.\n\nHow would you change the plan if the busiest locker filled up by noon?",
+  "alt": "Parcel Locker Placement by Muhammad Usaid. A parcel sits in an open teal locker beside a curved path and footbridge at dusk.",
+  "hashtags": ["#LocationAnalytics", "#Python", "#LastMileDelivery"]
+}
