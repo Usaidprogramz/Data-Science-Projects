@@ -1,0 +1,5 @@
+{
+  "body": "What would you pay to keep a data center from using a single litre of cooling water?\n\nFor Data Center Cooling Costs, I compared three strategies on the same simulated year of weather and server demand. I priced electricity hour by hour because running dry cooling on a hot afternoon can mean paying peak rates.\n\nAt four dollars per cubic metre of water, switching between wet and dry cooling saved $12,439 over running dry all year. The trade-off was 5,308 cubic metres of additional site water.\n\nI used AI assistance for the simulation, code and artwork. The model excludes equipment purchases and water used to generate electricity.\n\nWould you set a water limit before comparing the bills?",
+  "alt": "A teal water droplet reflects server racks above a metal cooling fan. The cover reads Data Center Cooling Costs and credits Muhammad Usaid.",
+  "hashtags": ["#DataCenters", "#DataAnalytics", "#WaterEfficiency"]
+}
